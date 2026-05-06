@@ -1,0 +1,27 @@
+language: 'typescript'
+type: 'application'
+
+tasks:
+  build:
+    command: 'npm run build'
+    inputs:
+      - 'src/**/*'
+      - 'tsconfig.json'
+    outputs:
+      - 'dist'
+
+  test:
+    command: 'npm run test'
+    inputs:
+      - 'src/**/*'
+      - 'tsconfig.json'
+
+  lint:
+    command: 'npm run lint'
+    inputs:
+      - 'src/**/*'
+      - 'tsconfig.json'
+
+  start:
+    command: 'npm run start'
+    local: true
